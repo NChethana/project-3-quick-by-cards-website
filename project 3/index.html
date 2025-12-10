@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>QuickBuy Cards</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="top-nav">
+        <div class="logo">QuickBuy Cards</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="cart-icon" id="openCart">
+            <span>🛒</span>
+            <span id="cart-count">0</span>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="card">
+            <span class="corner"></span>
+            <img src="OIP1.jpg" class="shoe-img">
+      
+            <div class="watermark">AIR</div>
+            <h3>Nike Air</h3>
+            <button class="add-btn" data-name="Nike Air" data-price="85" data-img="shoe.png">Add to Cart</button>
+        </div>
+    </div>
+
+       <div class="container">
+        <div class="card">
+            <span class="corner"></span>
+            <img src="OIP2.jpg" class="shoe-img">
+         
+            <div class="watermark">MILLION</div>
+            <h3>Lady Million</h3>
+            <button class="add-btn" data-name="Lady Million" data-price="72.87" data-img="shoe.png">Add to Cart</button>
+        </div>
+    </div>
+
+          <div class="container">
+            <div class="card">
+                <span class="corner"></span>
+                <img src="OIP.jpg" class="shoe-img">
+                
+                <div class="watermark">DIOR</div>
+                <h3>Christian Dior Bag</h3>
+         
+                <button class="add-btn" data-name="Christian Dior Bag" data-price="34" data-img="shoe.png">Add to Cart</button>
+            </div>
+        </div>
+    <!-- CART PANEL -->
+    <div class="cart-panel" id="cartPanel">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <span id="closeCart" class="close-btn">✖</span>
+        </div>
+
+        <div class="cart-items" id="cartItems"></div>
+
+        <div class="cart-footer">
+            <h3>Total: $<span id="totalPrice">0</span></h3>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
